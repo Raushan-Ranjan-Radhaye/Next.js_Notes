@@ -1,0 +1,48 @@
+.loader-line{
+  height:4px;
+  width:100%;
+  background-color:#f3f3f3;
+  position:relative;
+  overflow:hidden;
+  margin:0px;
+  padding:0px;
+}
+.loader-line:before{
+  content:"";
+  position:absolute;
+  top:0px;
+  left:0px;
+  height:4px;
+  width:100%;
+  background-color:#f44336;
+  animation:line-loader 2s cubic-bezier(0.2, 0.68, 0.25, 1) infinite;
+  -webkit-animation:line-loader 2s cubic-bezier(0.2, 0.68, 0.25, 1) infinite;
+}
+@keyframes line-loader{
+  0%{
+    left:-100%;
+    width:100%;
+  }
+  50%{
+    left:25%;
+    width:50%;
+  }
+  100%{
+    left:100%;
+    width:100%;
+  }
+}
+@-webkit-keyframes line-loader{
+  0%{
+    left:-100%;
+    width:100%;
+  }
+  50%{
+    left:25%;
+    width:50%;
+  }
+  100%{
+    left:100%;
+    width:100%;
+  }
+}
